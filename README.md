@@ -4,7 +4,8 @@ Four [KOReader user patches](https://github.com/koreader/koreader/wiki/User-patc
 
 They were written for the **[PocKoBook plugin](https://github.com/alefaraci/pocketbook-suite)**, which makes KOReader look and behave like the PocketBook's reader, and work best with it. Two of them work on their own too.
 
-Tested only on a **PocketBook Era Lite (PB710)**, firmware 6.11, with **KOReader v2026.07.1**. Other PocketBook models may work. That hasn't been tried.
+>[!Important]
+> **PocketBook only.** Tested only on a **PocketBook Era Lite (PB710)**, firmware 6.11, with **KOReader v2026.07.1**. Other PocketBook models may work. That hasn't been tried.
 
 ## The patches
 
